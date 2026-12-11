@@ -23,7 +23,9 @@
 - Actor identity and role are derived by the backend from verified authentication context. Clients must not submit privileged actor fields.
 - Bed-state changes and audit records must be atomic; audit history must be append-only and protected at database level.
 
-## Team workstreams
+## Project team
+
+OUJAI has **four implementation team members**:
 
 | Team member / workstream | Responsibilities | Main repositories |
 |---|---|---|
@@ -31,7 +33,10 @@
 | **Beshoy — Team Lead / Data Engineering** | Synthetic data, data quality, PostgreSQL schema/Alembic foundation, bed-state foundation, GP-II Flutter workstream | oujai-data-science, oujai-mobile |
 | **Aisha — Data Analysis / Web** | React frontend, patient flow, 2D SVG/Canvas fallback, analytics and CSV export | oujai-web |
 | **Rola — AI / UI-UX** | Forecasting, Figma, Three.js 3D map and GP-II AI work | oujai-data-science, oujai-web |
-| **Fifth team member** | Assignment pending confirmation | TBD |
+
+### Academic supervision
+
+The supervising engineer is the **academic project reviewer**, not a fifth team member. Her GitHub account is used for project oversight/review, not as an implementation workstream. Repository access and PR reviewer assignment should use her verified GitHub handle and the minimum required permission.
 
 ## Repositories
 
