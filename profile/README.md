@@ -10,7 +10,7 @@
 - **Bed operations:** Available, Reserved, Occupied, Cleaning, and Maintenance states controlled through authorized staff workflows.
 - **Digital twin:** Web-based spatial view with 3D visualization and a 2D fallback.
 - **Patient flow:** Synthetic admission, transfer, and discharge journeys.
-- **Operational alerts and analytics:** Configurable operational signals, BOR, ALOS, turnaround and flow metrics.
+- **Operational alerts and analytics:** Operational alerts, BOR, ALOS, turnaround and flow metrics.
 - **Forecasting:** GP-I 24-hour hourly department-level synthetic forecasts; GP-II extension to 24–72 hours after validation.
 - **Clients:** React web dashboard and Flutter operational assistant.
 - **Backend:** FastAPI modular monolith, PostgreSQL 16, REST APIs, Docker Compose.
@@ -22,6 +22,16 @@
 - A 60-bed / two-floor expansion is not canonical until approved through a documented decision.
 - Actor identity and role are derived by the backend from verified authentication context. Clients must not submit privileged actor fields.
 - Bed-state changes and audit records must be atomic; audit history must be append-only and protected at database level.
+
+## Team workstreams
+
+| Team member / workstream | Responsibilities | Main repositories |
+|---|---|---|
+| **IT / Backend, Infrastructure & DevOps** | FastAPI, PostgreSQL integration, REST APIs, Docker Compose, CI/CD, security and integration | .github, oujai-docs, oujai-backend, oujai-infrastructure |
+| **Beshoy — Team Lead / Data Engineering** | Synthetic data, data quality, PostgreSQL schema/Alembic foundation, bed-state foundation, GP-II Flutter workstream | oujai-data-science, oujai-mobile |
+| **Aisha — Data Analysis / Web** | React frontend, patient flow, 2D SVG/Canvas fallback, analytics and CSV export | oujai-web |
+| **Rola — AI / UI-UX** | Forecasting, Figma, Three.js 3D map and GP-II AI work | oujai-data-science, oujai-web |
+| **Fifth team member** | Assignment pending confirmation | TBD |
 
 ## Repositories
 
