@@ -1,6 +1,7 @@
-# OUJAI Organization CODEOWNERS Template
-# Replace <GITHUB_USERNAME_*> placeholders with verified student GitHub handles once added to the organization.
-
-*                               @<GITHUB_USERNAME_IT>
-/profile/                       @<GITHUB_USERNAME_IT>
-/ISSUE_TEMPLATE/                @<GITHUB_USERNAME_IT>
+# CODEOWNERS reference file
+# Do not add guessed usernames or placeholder handles: GitHub requires real @user or @team handles.
+# Until the team verifies its GitHub usernames and team slugs, ownership is documented in:
+# https://github.com/OUJAI/oujai-docs/blob/main/governance/TEAM_MATRIX_AND_PERMISSIONS.md
+#
+# After handles are verified, add path-specific owners here and ensure each owner is
+# an active organization member with sufficient repository access.
